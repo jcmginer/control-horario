@@ -1,0 +1,27 @@
+{
+  "name": "control-horario",
+  "version": "1.0.0",
+  "description": "Cruza los fichajes de la plantilla con la planificación de turnos, detecta incidencias de horario y de ubicación, y avisa al responsable de cada empresa.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "generar-ejemplo": "node scripts/generar-ejemplo.ts",
+    "revisar": "node src/cli.ts",
+    "demo": "node src/cli.ts --desde 2026-10-22 --hasta 2026-10-28 --forzar",
+    "demo:api": "node scripts/demo-api.ts",
+    "api-simulada": "node mock/api-fichajes.ts",
+    "test": "node --test test/",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

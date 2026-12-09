@@ -1,0 +1,76 @@
+{
+  "empresas": [
+    {
+      "id": "panaderia",
+      "nombre": "Panadería Ejemplo S.L.",
+      "responsable": "responsable-panaderia"
+    },
+    {
+      "id": "logistica",
+      "nombre": "Logística Ejemplo S.L.",
+      "responsable": "responsable-logistica"
+    },
+    {
+      "id": "clinica",
+      "nombre": "Clínica Ejemplo S.L.",
+      "responsable": "responsable-clinica"
+    }
+  ],
+  "centros": [
+    {
+      "id": "obrador",
+      "nombre": "Obrador",
+      "lat": 40.4251,
+      "lon": -3.6912,
+      "radio_m": 150
+    },
+    {
+      "id": "tienda",
+      "nombre": "Tienda centro",
+      "lat": 40.4189,
+      "lon": -3.7024,
+      "radio_m": 100
+    },
+    {
+      "id": "almacen",
+      "nombre": "Almacén",
+      "lat": 40.3712,
+      "lon": -3.6523,
+      "radio_m": 300
+    },
+    {
+      "id": "clinica",
+      "nombre": "Clínica",
+      "lat": 40.4372,
+      "lon": -3.6795,
+      "radio_m": 100
+    }
+  ],
+  "empleados": [
+    {
+      "id": "E01",
+      "nombre": "Lucía Ferrer",
+      "empresa": "panaderia"
+    },
+    {
+      "id": "E02",
+      "nombre": "Marcos Vidal",
+      "empresa": "panaderia"
+    },
+    {
+      "id": "E03",
+      "nombre": "Nuria Sáez",
+      "empresa": "logistica"
+    },
+    {
+      "id": "E04",
+      "nombre": "Pablo Ortega",
+      "empresa": "logistica"
+    },
+    {
+      "id": "E05",
+      "nombre": "Irene Campos",
+      "empresa": "clinica"
+    }
+  ]
+}

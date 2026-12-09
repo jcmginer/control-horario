@@ -1,0 +1,170 @@
+[
+  {
+    "empleado": "E01",
+    "fecha": "2026-10-22",
+    "inicio": "06:00",
+    "fin": "14:00",
+    "centro": "obrador"
+  },
+  {
+    "empleado": "E01",
+    "fecha": "2026-10-23",
+    "inicio": "06:00",
+    "fin": "14:00",
+    "centro": "obrador"
+  },
+  {
+    "empleado": "E01",
+    "fecha": "2026-10-26",
+    "inicio": "06:00",
+    "fin": "14:00",
+    "centro": "obrador"
+  },
+  {
+    "empleado": "E01",
+    "fecha": "2026-10-27",
+    "inicio": "06:00",
+    "fin": "14:00",
+    "centro": "obrador"
+  },
+  {
+    "empleado": "E01",
+    "fecha": "2026-10-28",
+    "inicio": "06:00",
+    "fin": "14:00",
+    "centro": "obrador"
+  },
+  {
+    "empleado": "E02",
+    "fecha": "2026-10-22",
+    "inicio": "09:00",
+    "fin": "17:00",
+    "centro": "tienda"
+  },
+  {
+    "empleado": "E02",
+    "fecha": "2026-10-23",
+    "inicio": "09:00",
+    "fin": "17:00",
+    "centro": "tienda"
+  },
+  {
+    "empleado": "E02",
+    "fecha": "2026-10-26",
+    "inicio": "09:00",
+    "fin": "17:00",
+    "centro": "tienda"
+  },
+  {
+    "empleado": "E02",
+    "fecha": "2026-10-27",
+    "inicio": "09:00",
+    "fin": "17:00",
+    "centro": "tienda"
+  },
+  {
+    "empleado": "E02",
+    "fecha": "2026-10-28",
+    "inicio": "09:00",
+    "fin": "17:00",
+    "centro": "tienda"
+  },
+  {
+    "empleado": "E03",
+    "fecha": "2026-10-22",
+    "inicio": "22:00",
+    "fin": "06:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E03",
+    "fecha": "2026-10-23",
+    "inicio": "22:00",
+    "fin": "06:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E03",
+    "fecha": "2026-10-26",
+    "inicio": "22:00",
+    "fin": "06:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E03",
+    "fecha": "2026-10-27",
+    "inicio": "22:00",
+    "fin": "06:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E04",
+    "fecha": "2026-10-22",
+    "inicio": "07:00",
+    "fin": "15:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E04",
+    "fecha": "2026-10-23",
+    "inicio": "07:00",
+    "fin": "15:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E04",
+    "fecha": "2026-10-26",
+    "inicio": "07:00",
+    "fin": "15:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E04",
+    "fecha": "2026-10-27",
+    "inicio": "07:00",
+    "fin": "15:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E04",
+    "fecha": "2026-10-28",
+    "inicio": "07:00",
+    "fin": "15:00",
+    "centro": "almacen"
+  },
+  {
+    "empleado": "E05",
+    "fecha": "2026-10-22",
+    "inicio": "08:00",
+    "fin": "15:00",
+    "centro": "clinica"
+  },
+  {
+    "empleado": "E05",
+    "fecha": "2026-10-23",
+    "inicio": "08:00",
+    "fin": "15:00",
+    "centro": "clinica"
+  },
+  {
+    "empleado": "E05",
+    "fecha": "2026-10-26",
+    "inicio": "08:00",
+    "fin": "15:00",
+    "centro": "clinica"
+  },
+  {
+    "empleado": "E05",
+    "fecha": "2026-10-27",
+    "inicio": "08:00",
+    "fin": "15:00",
+    "centro": "clinica"
+  },
+  {
+    "empleado": "E05",
+    "fecha": "2026-10-28",
+    "inicio": "08:00",
+    "fin": "15:00",
+    "centro": "clinica"
+  }
+]
